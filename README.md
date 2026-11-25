@@ -4,11 +4,11 @@ Trabalho da disciplina IMD1152 - Coleta e Raspagem de Dados (UFRN), 3ª unidade,
 
 Equipe:
 
-- Pessoa 1: Bruna Caroliny Custódio da Silva
-- Pessoa 2: Alan de Castro Oliveira
-- Pessoa 3: Bianca Bezerra Pires
-- Pessoa 4: Dimitri Amaral de Lima
-- Pessoa 5: George Antonio dos Santos Bezerra
+- Bianca Bezerra Pires
+- Alan de Castro Oliveira
+- Bruna Caroliny Custódio da Silva
+- Dimitri Amaral de Lima
+- George Antonio dos Santos Bezerra
 
 ## Problema
 
@@ -28,11 +28,11 @@ Meta: reunir mais de 100 mil registros de despesas, combinando três métodos de
 
 | Integrante | Parte | Notebook | Entrega | Prazo |
 | --- | --- | --- | --- | --- |
-| Bruna (Pessoa 1) | Coleta das despesas (CSV) | `01_despesas_csv.ipynb` | `despesas_limpas.csv` | 26/11 |
-| Alan (Pessoa 2) | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
-| Bianca (Pessoa 3) | Tratamento das despesas (categorias, CPF, outliers IQR, encoding) | `03_tratamento_despesas.ipynb` | `despesas_tratadas.csv` | 27/11 |
-| Dimitri (Pessoa 4) | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
-| George (Pessoa 5) | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
+| Bruna | Coleta das despesas (CSV) | `01_despesas_csv.ipynb` | `despesas_limpas.csv` | 26/11 |
+| A definir | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
+| Bianca | Tratamento das despesas (categorias, CPF, outliers IQR, encoding) | `03_tratamento_despesas.ipynb` | `despesas_tratadas.csv` | 27/11 |
+| A definir | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
+| A definir | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
 
 ## Integração
 
@@ -48,57 +48,6 @@ As três fontes se ligam pelo id do deputado: no CSV da cota, provavelmente a co
 | 29/11 | Revisão e ensaio |
 | 30/11 | Entrega no SIGAA |
 | A partir de 01/12 | Apresentação |
-
-## Status
-
-- [ ] Bruna (Pessoa 1): coleta
-- [ ] Bruna (Pessoa 1): limpeza
-- [ ] Bruna (Pessoa 1): CSV no repositório
-- [ ] Bruna (Pessoa 1): linha no relatório
-
-- [ ] Alan (Pessoa 2): coleta
-- [ ] Alan (Pessoa 2): limpeza
-- [ ] Alan (Pessoa 2): CSV no repositório
-- [ ] Alan (Pessoa 2): linha no relatório
-
-- [ ] Bianca (Pessoa 3): coleta
-- [ ] Bianca (Pessoa 3): limpeza
-- [ ] Bianca (Pessoa 3): CSV no repositório
-- [ ] Bianca (Pessoa 3): linha no relatório
-
-- [ ] Dimitri (Pessoa 4): coleta
-- [ ] Dimitri (Pessoa 4): limpeza
-- [ ] Dimitri (Pessoa 4): CSV no repositório
-- [ ] Dimitri (Pessoa 4): linha no relatório
-
-- [ ] George (Pessoa 5): coleta
-- [ ] George (Pessoa 5): limpeza
-- [ ] George (Pessoa 5): CSV no repositório
-- [ ] George (Pessoa 5): linha no relatório
-
-## Padrão de entrega
-
-- Dado bruto preservado, sem alteração.
-- Dado tratado em CSV (separador `;`, codificação UTF-8).
-- Notebook executado e reproduzível do início ao fim.
-- Relatório com fonte, URL, data da coleta, registros antes/depois, nulos e duplicatas.
-
-## Como contribuir
-
-1. No Colab, use **Arquivo > Salvar uma cópia no GitHub** e salve dentro da pasta `notebooks/`.
-2. Edite apenas o seu próprio notebook.
-3. Use Conventional Commits nas mensagens de commit, por exemplo:
-   - `feat: adiciona coleta de despesas via CSV`
-   - `fix: corrige parsing de valores monetários`
-   - `docs: atualiza relatório de coleta`
-   - `chore: atualiza requirements.txt`
-
-## Ética
-
-- Usar apenas dados públicos.
-- Respeitar uma pausa entre requisições no web scraping.
-- Remover e-mails dos deputados e CPFs de fornecedores pessoa física antes de publicar qualquer dado.
-- Apresentar os resultados de forma neutra, sem viés político.
 
 ## Sobre os dados brutos
 
