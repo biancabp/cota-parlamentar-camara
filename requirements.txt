@@ -2,4 +2,6 @@ pandas
 numpy
 requests
 beautifulsoup4
+matplotlib
+plotly
 scikit-learn
