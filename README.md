@@ -2,7 +2,13 @@
 
 Trabalho da disciplina IMD1152 - Coleta e Raspagem de Dados (UFRN), 3ª unidade, professora Francimaria Nascimento.
 
-Equipe: Bruna (Pessoa 1), Pessoa 2, Bianca (Pessoa 3), Pessoa 4, Pessoa 5.
+Equipe:
+
+- Pessoa 1: Bruna Caroliny Custódio da Silva
+- Pessoa 2: Alan de Castro Oliveira
+- Pessoa 3: Bianca Bezerra Pires
+- Pessoa 4: Dimitri Amaral de Lima
+- Pessoa 5: George Antonio dos Santos Bezerra
 
 ## Problema
 
@@ -23,10 +29,10 @@ Meta: reunir mais de 100 mil registros de despesas, combinando três métodos de
 | Integrante | Parte | Notebook | Entrega | Prazo |
 | --- | --- | --- | --- | --- |
 | Bruna (Pessoa 1) | Coleta das despesas (CSV) | `01_despesas_csv.ipynb` | `despesas_limpas.csv` | 26/11 |
-| Pessoa 2 | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
+| Alan (Pessoa 2) | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
 | Bianca (Pessoa 3) | Tratamento das despesas (categorias, CPF, outliers IQR, encoding) | `03_tratamento_despesas.ipynb` | `despesas_tratadas.csv` | 27/11 |
-| Pessoa 4 | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
-| Pessoa 5 | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
+| Dimitri (Pessoa 4) | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
+| George (Pessoa 5) | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
 
 ## Integração
 
@@ -50,25 +56,25 @@ As três fontes se ligam pelo id do deputado: no CSV da cota, provavelmente a co
 - [ ] Bruna (Pessoa 1): CSV no repositório
 - [ ] Bruna (Pessoa 1): linha no relatório
 
-- [ ] Pessoa 2: coleta
-- [ ] Pessoa 2: limpeza
-- [ ] Pessoa 2: CSV no repositório
-- [ ] Pessoa 2: linha no relatório
+- [ ] Alan (Pessoa 2): coleta
+- [ ] Alan (Pessoa 2): limpeza
+- [ ] Alan (Pessoa 2): CSV no repositório
+- [ ] Alan (Pessoa 2): linha no relatório
 
 - [ ] Bianca (Pessoa 3): coleta
 - [ ] Bianca (Pessoa 3): limpeza
 - [ ] Bianca (Pessoa 3): CSV no repositório
 - [ ] Bianca (Pessoa 3): linha no relatório
 
-- [ ] Pessoa 4: coleta
-- [ ] Pessoa 4: limpeza
-- [ ] Pessoa 4: CSV no repositório
-- [ ] Pessoa 4: linha no relatório
+- [ ] Dimitri (Pessoa 4): coleta
+- [ ] Dimitri (Pessoa 4): limpeza
+- [ ] Dimitri (Pessoa 4): CSV no repositório
+- [ ] Dimitri (Pessoa 4): linha no relatório
 
-- [ ] Pessoa 5: coleta
-- [ ] Pessoa 5: limpeza
-- [ ] Pessoa 5: CSV no repositório
-- [ ] Pessoa 5: linha no relatório
+- [ ] George (Pessoa 5): coleta
+- [ ] George (Pessoa 5): limpeza
+- [ ] George (Pessoa 5): CSV no repositório
+- [ ] George (Pessoa 5): linha no relatório
 
 ## Padrão de entrega
 
