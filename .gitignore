@@ -9,3 +9,6 @@ __pycache__/
 # baixado do portal da Câmara, fora do controle de versão.
 dados/brutos/*.csv
 __pycache__/
+
+# Metadados do Windows (download via WSL)
+*:Zone.Identifier
