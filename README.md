@@ -32,7 +32,7 @@ Meta: reunir mais de 100 mil registros de despesas, combinando três métodos de
 | George | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
 | Bianca | Tratamento das despesas (categorias, CPF, outliers IQR, encoding) | `03_tratamento_despesas.ipynb` | `despesas_tratadas.csv` | 27/11 |
 | Alan | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
-| Dimitri | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
+| Dimitri | Integração, validação e gráficos | `06_integracao_analise_v2.ipynb` | `dataset_final_v2.csv` | 28/11 |
 
 ## Integração
 
