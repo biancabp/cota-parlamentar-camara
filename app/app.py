@@ -11,7 +11,7 @@ import pandas as pd
 import plotly.graph_objects as go
 from dash import Dash, Input, Output, dcc, html
 
-ARQUIVO = Path(__file__).resolve().parent.parent / "dados" / "tratados" / "dataset_final.csv"
+ARQUIVO = Path(__file__).resolve().parent.parent / "dados" / "tratados" / "dataset_final_v2.csv"
 df = pd.read_csv(ARQUIVO, encoding="utf-8-sig")
 
 CATEGORIAS = {
