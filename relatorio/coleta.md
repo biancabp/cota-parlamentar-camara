@@ -2,7 +2,7 @@
 
 | Fonte | Responsável | URL | Método | Data da coleta | Registros antes | Registros depois | Nulos | Duplicatas removidas |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Despesas da cota parlamentar | Bruna | https://www.camara.leg.br/cotas/Ano-2025.csv.zip | CSV | 30/11/2026 | 170.615 | 161.837 | 0 | 0 |
+| Despesas da cota parlamentar | Bruna | https://www.camara.leg.br/cotas/Ano-2025.csv.zip | CSV | 25/11/2026 | 170.615 | 161.837 | 0 | 0 |
 | Deputados e partidos | George | https://dadosabertos.camara.leg.br/api/v2/deputados?dataInicio=2025-01-01&dataFim=2025-12-31&ordenarPor=id&ordem=ASC | API | 26/11/2026 12:36 (BRT) | 604 | 578 | 0 | 26 (IDs duplicados entre páginas) |
 | Perfis dos deputados | Alan | https://www.camara.leg.br/deputados/{id} | Web scraping | 29/11/2026 | 513 | 513 (0 falhas, 0 bloqueios por robots.txt) | 516 (quase todos na coluna `salario_api_transparencia`, que ficou vazia para todos os deputados) | 0 |
 
