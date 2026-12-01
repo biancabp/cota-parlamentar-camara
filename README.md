@@ -29,10 +29,10 @@ Meta: reunir mais de 100 mil registros de despesas, combinando três métodos de
 | Integrante | Parte | Notebook | Entrega | Prazo |
 | --- | --- | --- | --- | --- |
 | Bruna | Coleta das despesas (CSV) | `01_despesas_csv.ipynb` | `despesas_limpas.csv` | 26/11 |
-| A definir | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
+| George | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
 | Bianca | Tratamento das despesas (categorias, CPF, outliers IQR, encoding) | `03_tratamento_despesas.ipynb` | `despesas_tratadas.csv` | 27/11 |
-| A definir | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
-| A definir | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
+| Alan | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
+| Dimitri | Integração, validação e gráficos | `05_integracao_analise.ipynb` | `dataset_final.csv` | 28/11 |
 
 ## Integração
 
