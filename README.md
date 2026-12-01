@@ -28,7 +28,7 @@ Meta: reunir mais de 100 mil registros de despesas, combinando três métodos de
 
 | Integrante | Parte | Notebook | Entrega | Prazo |
 | --- | --- | --- | --- | --- |
-| Bruna | Coleta das despesas (CSV) | `01_despesas_csv.ipynb` | `despesas_limpas.csv` | 26/11 |
+| Bruna | Coleta das despesas (CSV) | `01_coleta_despesas.ipynb` | `despesas_limpas.csv` | 26/11 |
 | George | Deputados e partidos (API) | `02_deputados_api.ipynb` | `deputados_api.csv` | 26/11 |
 | Bianca | Tratamento das despesas (categorias, CPF, outliers IQR, encoding) | `03_tratamento_despesas.ipynb` | `despesas_tratadas.csv` | 27/11 |
 | Alan | Web scraping dos perfis | `04_perfis_scraping.ipynb` | `perfis_scraping.csv` | 27/11 |
@@ -36,7 +36,7 @@ Meta: reunir mais de 100 mil registros de despesas, combinando três métodos de
 
 ## Integração
 
-As três fontes se ligam pelo id do deputado: no CSV da cota, provavelmente a coluna `ideCadastro`; na API e no scraping, o id do deputado. O fluxo é: API + web scraping ligados pelo id do deputado, depois despesas agregadas por deputado, unindo tudo com `pd.merge`.
+As três fontes se ligam pelo id do deputado: no CSV da cota, a coluna `ideCadastro` (confirmado na documentação da CEAP — não usar `nuDeputadoId`); na API e no scraping, o campo `id`. O fluxo é: API + web scraping ligados pelo id do deputado, depois despesas agregadas por deputado, unindo tudo com `pd.merge`.
 
 ## Cronograma
 
