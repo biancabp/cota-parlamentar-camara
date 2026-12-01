@@ -116,7 +116,6 @@ app.layout = html.Div([
         kpi("deputados", "Deputados"),
         kpi("despesas", "Notas lançadas"),
         kpi("media", "Média por deputado"),
-        kpi("presenca", "Presença média em plenário"),
     ], className="kpis"),
     html.Section([
         card("Gasto por categoria", grafico("g-categoria")),
@@ -124,14 +123,13 @@ app.layout = html.Div([
         card("Top 10 deputados", grafico("g-top")),
         card("Gasto por partido", grafico("g-partido")),
         card("Gasto médio por deputado, por estado", grafico("g-uf")),
-        card("Presença em plenário × gasto", grafico("g-presenca")),
     ], className="grade"),
 ], className="pagina")
 
 
 @app.callback(
-    [Output("kpi-" + k, "children") for k in ["total", "deputados", "despesas", "media", "presenca"]]
-    + [Output(g, "figure") for g in ["g-categoria", "g-mes", "g-top", "g-partido", "g-uf", "g-presenca"]],
+    [Output("kpi-" + k, "children") for k in ["total", "deputados", "despesas", "media"]]
+    + [Output(g, "figure") for g in ["g-categoria", "g-mes", "g-top", "g-partido", "g-uf"]],
     Input("f-partido", "value"),
     Input("f-uf", "value"),
 )
@@ -147,15 +145,13 @@ def atualizar(partidos, ufs):
         vazio.add_annotation(text="Sem dados para o filtro", showarrow=False, font=dict(color=TEXTO_2))
         vazio.update_xaxes(visible=False)
         vazio.update_yaxes(visible=False)
-        return ["—"] * 5 + [vazio] * 6
+        return ["—"] * 4 + [vazio] * 5
 
-    presenca = d["pct_presenca_plenario"].mean()
     kpis = [
         brl(d["gasto_total"].sum(), curto=True),
         f"{len(d):,}".replace(",", "."),
         f"{int(d['qtd_despesas'].sum()):,}".replace(",", "."),
         brl(d["gasto_total"].mean(), curto=True),
-        f"{presenca:.1f}%".replace(".", ",") if pd.notna(presenca) else "—",
     ]
 
     # categorias: top 8 + "Outras"
@@ -196,18 +192,7 @@ def atualizar(partidos, ufs):
     g_uf.update_yaxes(tickprefix="R$ ", tickformat="~s")
     g_uf.update_xaxes(showgrid=False, tickfont=dict(color=TEXTO, size=10), tickangle=-90)
 
-    p = d.dropna(subset=["pct_presenca_plenario"])
-    g_pres = layout_base(go.Figure(go.Scatter(
-        x=p["pct_presenca_plenario"], y=p["gasto_total"], mode="markers",
-        marker=dict(size=8, color=COR, opacity=0.7, line=dict(color="#ffffff", width=1)),
-        customdata=list(zip(p["nome"] + " (" + p["partido"] + "-" + p["uf"] + ")",
-                            [brl(v) for v in p["gasto_total"]])),
-        hovertemplate="<b>%{customdata[0]}</b><br>Presença: %{x:.1f}%<br>Gasto: %{customdata[1]}<extra></extra>",
-    )))
-    g_pres.update_xaxes(ticksuffix="%", title=dict(text="presença em plenário", font=dict(size=10)))
-    g_pres.update_yaxes(tickprefix="R$ ", tickformat="~s")
-
-    return kpis + [g_cat, g_mes, g_top, g_part, g_uf, g_pres]
+    return kpis + [g_cat, g_mes, g_top, g_part, g_uf]
 
 
 if __name__ == "__main__":
